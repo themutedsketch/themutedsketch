@@ -1,94 +1,70 @@
-<!-- ========================================================= -->
-
-<!--                    ADITHYA KRISHNAN                       -->
-
-<!-- ========================================================= -->
-
 <div align="center">
 
-# ⚡ Adithya Krishnan
+<!-- Animated header -->
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111F,45:102A43,100:00D4FF&text=ADITHYA%20KRISHNAN&fontColor=EAF7FF&fontSize=42&fontAlignY=38&desc=ENGINEERING%20THE%20PHYSICAL%20WORLD&descAlignY=58&descSize=13&animation=fadeIn"
+  width="100%"
+  alt="Adithya Krishnan — Engineering the physical world"
+/>
 
-### Electronics & Embedded Systems Engineer
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=900&color=48DDFB&center=true&vCenter=true&width=650&lines=Electronics+%26+Embedded+Systems+Engineer;Robotics+%7C+Autonomous+Systems+%7C+Automation;Building+hardware+that+thinks+and+acts;C%2FC%2B%2B+%7C+Python+%7C+STM32+%7C+Arduino"
+       alt="Animated introduction" />
+</a>
 
-**Robotics • Embedded Systems • Automation • Electronics**
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+hardware+that+thinks+and+systems+that+move;Electronics+%7C+Embedded+Systems+%7C+Robotics;Hardware+%2B+Firmware+%2B+Control;Turning+engineering+ideas+into+working+systems" alt="Typing animation" />
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A192F?style=for-the-badge&logo=linkedin&logoColor=48DDFB)](https://www.linkedin.com/in/adithyakrishnan01/)
+[![GitHub](https://img.shields.io/badge/GITHUB-0A192F?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/themutedsketch)
+[![Email](https://img.shields.io/badge/EMAIL-0A192F?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:director@spaceborn.in)
 
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-themutedsketch-181717?style=for-the-badge\&logo=github)](https://github.com/themutedsketch)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Adithya%20Krishnan-0A66C2?style=for-the-badge\&logo=linkedin)](https://linkedin.com/in/adithyakrishnan01)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)](mailto:radithyakrishnan01@gmail.com)
-
-<br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=themutedsketch\&style=flat-square\&color=58A6FF)
+<img src="https://komarev.com/ghpvc/?username=themutedsketch&style=flat-square&color=0e7490&label=PROFILE+SIGNALS" alt="Profile views" />
 
 </div>
 
 ---
 
-## 🧭 About Me
+## `01 / THE ENGINEER`
 
-I'm an **Electronics & Communication Engineering graduate** working at the intersection of **electronics, embedded systems, robotics, and hardware-software integration**.
+I work at the intersection of **electronics, embedded software, and robotics** — turning ideas into systems that can sense, decide, and act in the real world.
 
-I'm a **Robotics Trainer** and **Director of Core Systems at Spaceborn**, while continuing to build hands-on experience across embedded systems, control-oriented engineering, PCB design, robotics, and automation.
+My interests run from low-level firmware and microcontrollers to autonomous systems, control logic, computer vision, and practical engineering tools.
 
-I enjoy working close to the hardware—from **circuits and microcontrollers to firmware, sensors, actuators, and physical systems**.
+- Building embedded and robotics projects from concept to working prototype.
+- Exploring reliable autonomy, state machines, and hardware–software integration.
+- Developing with **C/C++, Python, Arduino, and STM32**.
+- Teaching robotics and programming through hands-on, project-based learning.
 
-> **My goal:** build engineering systems where hardware and software work together as one.
+> **My approach:** Understand the system. Build the smallest working version. Test it on real hardware. Improve it.
 
 ---
 
-## 🎯 Current Focus
+## `02 / CURRENTLY BUILDING`
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚙️ Embedded Systems
+### ◈ ANSA
+**Autonomous Native System Architecture**
 
-* STM32
-* Arduino
-* Embedded C
-* Microcontroller systems
-* Sensors & actuators
+An ongoing exploration into structured autonomy for robotic and aerial systems.
 
-</td>
-<td width="50%">
-
-### 🤖 Robotics & Automation
-
-* Robotic systems
-* Automation
-* Motor control
-* Hardware-software integration
-* Autonomous systems
+- State-machine-driven system behaviour
+- Embedded implementation and hardware validation
+- Fault-aware behaviour and dependable control
 
 </td>
-</tr>
+<td width="50%" valign="top">
 
-<tr>
-<td width="50%">
+### ◈ NEXUS HFT
+**Local quantitative trading systems**
 
-### 🔌 Electronics
+A modular research project exploring market-data processing and strategy evaluation.
 
-* Circuit design
-* PCB design
-* Hardware prototyping
-* KiCad
-* Embedded electronics
-
-</td>
-<td width="50%">
-
-### 🌐 Expanding Knowledge
-
-* Control systems
-* Networking fundamentals
-* TCP/IP
-* Routing & switching
-* VLANs
+- Forex-first development
+- Python + C++ architecture
+- Backtesting and paper-trading foundations
 
 </td>
 </tr>
@@ -96,239 +72,83 @@ I enjoy working close to the hardware—from **circuits and microcontrollers to 
 
 ---
 
-# 🛠️ Technology Stack
+## `03 / SELECTED BUILDS`
 
-### 💻 Programming
+| Project | What it explores | Stack |
+|---|---|---|
+| **Gesture-Controlled Prosthetic Hand** | EMG and computer-vision-assisted hand control, with servo actuation and haptic feedback. | Arduino · Python · EMG · OpenCV |
+| **3D Scanner** | A low-cost scanning prototype built around an Arduino Nano. | Arduino · Sensors |
+| **3×3×3 LED Cube** | A programmable LED matrix with custom light patterns. | Arduino Uno · C/C++ |
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
-
-### 🔧 Embedded
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge\&logo=stmicroelectronics\&logoColor=white)
-
-### 🔌 Hardware & PCB
-
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge\&logo=kicad\&logoColor=white)
-![PCB Design](https://img.shields.io/badge/PCB%20Design-Engineering-222222?style=for-the-badge)
-![Circuit Design](https://img.shields.io/badge/Circuit%20Design-Electronics-222222?style=for-the-badge)
-
-### 🤖 Robotics
-
-![Robotics](https://img.shields.io/badge/Robotics-Systems-222222?style=for-the-badge)
-![Automation](https://img.shields.io/badge/Automation-Engineering-222222?style=for-the-badge)
-![Sensors](https://img.shields.io/badge/Sensors-Embedded-222222?style=for-the-badge)
-![Actuators](https://img.shields.io/badge/Actuators-Control-222222?style=for-the-badge)
-
-### 🧰 Engineering Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge\&logo=mathworks\&logoColor=white)
+*Project repositories and demonstrations will be linked here as they are published.*
 
 ---
 
-# 🧠 Engineering Philosophy
+## `04 / THE TOOLKIT`
 
-I like thinking about engineering systems as a complete chain rather than isolated components.
+<div align="center">
 
-```text
-             ┌───────────────┐
-             │    SENSORS    │
-             └───────┬───────┘
-                     │
-                     ▼
-             ┌───────────────┐
-             │ MICROCONTROLLER│
-             │ Arduino / STM32│
-             └───────┬───────┘
-                     │
-                     ▼
-             ┌───────────────┐
-             │   PROCESSING  │
-             │  / CONTROL    │
-             └───────┬───────┘
-                     │
-                     ▼
-             ┌───────────────┐
-             │   ACTUATORS   │
-             │ Motors / Servos│
-             └───────┬───────┘
-                     │
-                     ▼
-             ┌───────────────┐
-             │PHYSICAL SYSTEM│
-             └───────────────┘
-```
+**PROGRAMMING**
 
-> **Sense → Process → Decide → Act → Iterate**
+<img src="https://skillicons.dev/icons?i=c,cpp,python" alt="C, C++, Python" />
 
----
+**EMBEDDED & ELECTRONICS**
 
-# 🚀 Featured Engineering Projects
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi" alt="Arduino and Raspberry Pi" />
 
-## 🦾 Gesture-Controlled Prosthetic Hand
+**ENGINEERING & DEVELOPMENT**
 
-**EMG + Computer Vision | Arduino + Python**
+<img src="https://skillicons.dev/icons?i=git,github,vscode,cmake,linux" alt="Git, GitHub, VS Code, CMake, Linux" />
 
-A prosthetic hand project combining **EMG-based input, computer vision, servo-driven finger articulation, and 3D modelling** to create a gesture-controlled robotic prosthetic system.
+**DESIGN & EXPLORATION**
 
-**Engineering concepts**
+<img src="https://skillicons.dev/icons?i=opencv,blender" alt="OpenCV and Blender" />
 
-* EMG signal interaction
-* Computer vision
-* Servo control
-* Arduino-based control
-* Hardware/software integration
-* 3D modelling & mechanical design
-
-🏆 **Best Paper Award — NGIEC 2024**
-🥇 **1st Prize — AIKYA 2023**
-
-`Arduino` `Python` `EMG` `Computer Vision` `Servo Motors` `Shapr3D`
-
-**Repository:** `YOUR_REPOSITORY_LINK`
-
----
-
-## 📡 Arduino 3D Scanner
-
-**Arduino Nano | Sensors | Motor Control**
-
-A compact 3D scanning project using an **Arduino Nano, rotary platform, sensors, and controlled motor rotation** for object mapping.
-
-**Engineering concepts**
-
-* Sensor calibration
-* Motor control
-* Rotational scanning
-* Arduino Nano
-* Hardware prototyping
-
-`Arduino Nano` `Sensors` `Motor Control` `3D Scanning`
-
-**Repository:** `YOUR_REPOSITORY_LINK`
-
----
-
-## 💡 3×3×3 LED Cube
-
-**Arduino Uno | Digital Electronics | Multiplexing**
-
-A 27-LED three-dimensional display engineered around **time-division multiplexing** for synchronized LED animations.
-
-**Engineering concepts**
-
-* Digital electronics
-* LED control
-* Multiplexing
-* Timing
-* Arduino programming
-
-🏆 **Runner-up — AIKYA 2021**
-
-`Arduino Uno` `LEDs` `Digital Electronics` `Multiplexing`
-
-**Repository:** `YOUR_REPOSITORY_LINK`
-
----
+</div>
 
 <details>
-<summary><b>🔬 More Engineering Work</b></summary>
+<summary><b>More about my engineering interests</b></summary>
+<br/>
 
-<br>
-
-My broader engineering work spans:
-
-* Embedded systems
-* PCB design
-* Circuit prototyping
-* Robotics
-* Automation
-* Sensors and actuators
-* Microcontroller-based systems
-* Hardware-software integration
-
-Additional repository links can be added here as projects become public.
+- **Embedded systems:** firmware structure, microcontrollers, GPIO, timers, sensors, actuators and motor control.
+- **Robotics:** system architecture, state machines, autonomy, hardware integration and simulation.
+- **Software:** Python tooling, C/C++ development, testing and modular system design.
+- **Electronics:** prototyping, circuit fundamentals, PCB design workflows and debugging.
+- **Computer vision:** image processing and vision-assisted interaction.
 
 </details>
 
 ---
 
-# 📊 GitHub Activity
+## `05 / GITHUB ACTIVITY`
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=themutedsketch&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=themutedsketch&show_icons=true&hide_border=true&bg_color=07111F&title_color=48DDFB&icon_color=48DDFB&text_color=DCEAF5&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=themutedsketch&layout=compact&hide_border=true&bg_color=07111F&title_color=48DDFB&text_color=DCEAF5" alt="Most used languages" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=themutedsketch&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=themutedsketch&theme=github-dark-blue&hide_border=true" />
+<img width="72%" src="https://streak-stats.demolab.com?user=themutedsketch&hide_border=true&background=07111F&ring=48DDFB&fire=48DDFB&currStreakLabel=48DDFB&sideLabels=DCEAF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=91A8BA" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-# 📈 Contribution Graph
+## `06 / THE NEXT ITERATION`
+
+I'm continuously improving my skills in embedded firmware, robotics, Python, and systems engineering — and I enjoy collaborating with people who like building things that work beyond the screen.
+
+**If you're working on robotics, embedded systems, or an interesting hardware–software problem, let's connect.**
 
 <div align="center">
 
-[![Adithya's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=themutedsketch\&theme=github-compact\&hide_border=true)](https://github.com/themutedsketch)
+<a href="https://www.linkedin.com/in/adithyakrishnan01/">
+  <img src="https://img.shields.io/badge/LET'S_BUILD_SOMETHING-48DDFB?style=for-the-badge&logo=linkedin&logoColor=07111F" alt="Let's connect on LinkedIn" />
+</a>
 
-</div>
+<br/><br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00D4FF,100:07111F" width="100%" alt="" />
 
-# 🏅 GitHub Profile
-
-<div align="center">
-
-[![Followers](https://img.shields.io/github/followers/themutedsketch?style=for-the-badge\&logo=github\&label=Followers)](https://github.com/themutedsketch?tab=followers)
-
-[![Repositories](https://img.shields.io/badge/dynamic/json?style=for-the-badge\&logo=github\&label=Public%20Repositories\&query=%24.public_repos\&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fthemutedsketch)](https://github.com/themutedsketch?tab=repositories)
-
-</div>
-
----
-
-# 🌈🐱 Nyan Mode
-
-<div align="center">
-
-<img src="assets/nyan-cat.gif" width="420" alt="Flying rainbow Nyan Cat">
-
-### Because every engineering lab needs one unnecessary but important subsystem.
-
-</div>
-
----
-
-# 📬 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-themutedsketch-181717?style=for-the-badge\&logo=github)](https://github.com/themutedsketch)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Adithya%20Krishnan-0A66C2?style=for-the-badge\&logo=linkedin)](https://linkedin.com/in/adithyakrishnan01)
-
-[![Email](https://img.shields.io/badge/Email-radithyakrishnan01%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:radithyakrishnan01@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-### `BUILD → TEST → DEBUG → IMPROVE`
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0d1117,100:161b22" width="100%" />
+<sub>Designed around curiosity, built through iteration. &nbsp;·&nbsp; `themutedsketch`</sub>
 
 </div>
