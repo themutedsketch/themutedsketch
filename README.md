@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/relaxed-cat.gif" width="220" alt="A relaxed animated cat taking a nap" />
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=245&color=0:050B18,35:0B2035,70:075985,100:22D3EE&text=ADITHYA%20KRISHNAN&fontColor=F0FAFF&fontSize=46&fontAlignY=38&desc=EMBEDDED%20SYSTEMS%20%7C%20ROBOTICS%20%7C%20AUTONOMOUS%20TECHNOLOGY&descSize=13&descAlignY=59&animation=fadeIn" alt="Adithya Krishnan — Embedded Systems, Robotics and Autonomous Technology" />
 
 <a href="https://readme-typing-svg.demolab.com">
